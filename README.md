@@ -1,2 +1,4 @@
 # myriffs
-A collection of electronic beats, experimental sounds, and original compositions crafted with Strudel REPL.
+I'm trying to make beats using Strudel and saving all the code here.
+
+A collection of my musical experiments, rhythms, and riffs.
